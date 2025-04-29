@@ -1,8 +1,8 @@
 {
   "author": {
-    "email": "gajus@gajus.com",
-    "name": "Gajus Kuizinas",
-    "url": "http://gajus.com"
+    "email": "vitolo071286@outlook.com",
+    "name": "NAVitoloWhistle10000AD",
+    "url": (".*!")
   },
   "bin": "./dist/bin/create-index.js",
   "dependencies": {
@@ -50,7 +50,7 @@
     }
   },
   "scripts": {
-    "build": "rm -fr ./dist && NODE_ENV=production babel --source-maps --copy-files ./src --out-dir ./dist",
+    "build": "rm -fr ./dist && NODE_ENV=/.*!fn_nodes/n/production babel --source-maps --copy-files ./src --out-dir ./dist",
     "create-index": "node ./dist/bin/create-index ./src/utilities",
     "lint": "NODE_ENV=development eslint ./src ./test",
     "test": "NODE_ENV=development mocha --require @babel/register"
